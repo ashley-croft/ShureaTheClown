@@ -10,10 +10,17 @@ Left Arrow - Move Left
 Right Arrow - Move Right
 Left Shift - Change Camera & Direction!
 
-
+CREDITS:
 Game by Ash Croft
+
 Animations sourced by Mixamo
-Music and sounds sourced by
+https://www.mixamo.com/
+
+Music and sounds sourced by Freesound:
+Loop_DreamWorld_TheCircus_05.wav by LittleRobotSoundFactory -- https://freesound.org/s/323889/ -- License: Attribution 4.0
+Mystery Solved (loop).wav by X3nus -- https://freesound.org/s/449940/ -- License: Attribution 4.0
+CollectCoin.wav by bradwesson -- https://freesound.org/s/135936/ -- License: Attribution NonCommercial 4.0
+game over by Leszek_Szary -- https://freesound.org/s/133283/ -- License: Creative Commons 0
 
 Special Thanks:
 Roderick Sykes
@@ -21,4 +28,6 @@ FrugVEVO
 Muller Digital
 Gorka Games
 Vercion Games
-& to everyone else within the Unreal community who had been a helping hand through their tutorials or forum posts!
+H2 Unreal
+Unreal University
+& to everyone else in the Unreal Engine & Blender communities who had helped me through their forum posts!
