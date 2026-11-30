@@ -5,13 +5,13 @@ Made for the Game Off 2026 on Itch.io!
 https://itch.io/jam/game-off-2026
 
 HOW TO PLAY:
-You take control of Shurea and must avoid the decending red obstacles from above while also staying on top of the ball and avoiding the bottomless pit.
-With the help of your ability to *shift* the camera's perspective along with the direction of Shurea from two perspectives, you'll surely be able to survive long enough!
+You take control of Shurea and must avoid the decending red obstacles from above while also staying on top of the circus ball and avoiding the bottomless pit.
+With the help of your ability to shift the camera's perspective along with the direction of Shurea from two perspectives, you'll surely be able to survive long enough!
 
 CONTROLS:
 Left Arrow - Move Left
 Right Arrow - Move Right
-Left Shift - Change Camera & Direction!
+Left Shift - Change Camera & Direction
 
 CREDITS:
 Game by Ash Croft
