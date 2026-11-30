@@ -1,5 +1,8 @@
+SHUREA THE CLOWN
+
 Thank you for playing my first ever video game!
-Made for the Game Off 2026 jam!
+Made for the Game Off 2026 on Itch.io!
+https://itch.io/jam/game-off-2026
 
 HOW TO PLAY:
 You take control of Shurea and must avoid the decending red obstacles from above while also staying on top of the ball and avoiding the bottomless pit.
@@ -19,7 +22,7 @@ https://www.mixamo.com/
 Music and sounds sourced by Freesound:
 Loop_DreamWorld_TheCircus_05.wav by LittleRobotSoundFactory -- https://freesound.org/s/323889/ -- License: Attribution 4.0
 Mystery Solved (loop).wav by X3nus -- https://freesound.org/s/449940/ -- License: Attribution 4.0
-CollectCoin.wav by bradwesson -- https://freesound.org/s/135936/ -- License: Attribution NonCommercial 4.0
+Coin_C_07 by cabled_mess -- https://freesound.org/s/350875/ -- License: Creative Commons 0
 game over by Leszek_Szary -- https://freesound.org/s/133283/ -- License: Creative Commons 0
 
 Special Thanks:
